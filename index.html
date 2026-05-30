@@ -1,0 +1,313 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Faiqoh ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(-45deg,#ff0080,#ff4da6,#ff99cc,#ffd6e7);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+overflow:hidden;
+color:white;
+height:100vh;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.slide{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:20px;
+text-align:center;
+}
+
+.active{
+display:flex;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(20px);
+padding:35px;
+border-radius:30px;
+box-shadow:0 8px 32px rgba(0,0,0,.25);
+max-width:900px;
+}
+
+h1{
+font-size:55px;
+text-shadow:0 0 15px rgba(255,255,255,.8);
+}
+
+h2{
+margin-top:10px;
+font-size:32px;
+}
+
+input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:15px;
+margin-top:15px;
+font-size:16px;
+}
+
+button{
+padding:14px 28px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff0080;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+margin-top:20px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+img{
+width:350px;
+height:450px;
+object-fit:cover;
+border-radius:25px;
+border:5px solid white;
+box-shadow:
+0 0 20px white,
+0 0 40px #ff66b3,
+0 0 60px #ff3399;
+}
+
+.ucapan{
+font-size:20px;
+line-height:35px;
+margin-top:20px;
+}
+
+.nav{
+margin-top:25px;
+}
+
+.balon{
+position:absolute;
+bottom:-120px;
+font-size:55px;
+animation:naik 12s linear infinite;
+}
+
+.b1{left:10%;}
+.b2{left:30%;animation-delay:2s;}
+.b3{left:50%;animation-delay:4s;}
+.b4{left:70%;animation-delay:6s;}
+.b5{left:90%;animation-delay:8s;}
+
+@keyframes naik{
+0%{
+transform:translateY(0);
+}
+100%{
+transform:translateY(-130vh);
+}
+}
+
+.star{
+position:absolute;
+color:white;
+animation:blink 2s infinite;
+}
+
+@keyframes blink{
+50%{
+opacity:.2;
+}
+}
+
+.footer{
+margin-top:20px;
+font-size:14px;
+opacity:.8;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:36px;
+}
+
+img{
+width:260px;
+height:340px;
+}
+
+.ucapan{
+font-size:17px;
+line-height:28px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<div class="star" style="top:10%;left:10%">✨</div>
+<div class="star" style="top:20%;left:80%">✨</div>
+<div class="star" style="top:70%;left:20%">✨</div>
+<div class="star" style="top:40%;left:90%">✨</div>
+<div class="star" style="top:80%;left:60%">✨</div>
+
+<div class="balon b1">🎈</div>
+<div class="balon b2">🎈</div>
+<div class="balon b3">🎈</div>
+<div class="balon b4">🎈</div>
+<div class="balon b5">🎈</div>
+
+<audio id="musik" loop>
+<source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SLIDE 1 -->
+<div class="slide active" id="slide1">
+
+<div class="card">
+
+<h1>🎂 Happy Birthday 🎂</h1>
+
+<h2>Faiqoh Shofwatul Munadhillah</h2>
+
+<p style="margin-top:15px">
+Masukkan kata sandi untuk membuka hadiah spesial ❤️
+</p>
+
+<input type="password" id="password" placeholder="Masukkan Password">
+
+<button onclick="login()">Buka Hadiah 🎁</button>
+
+</div>
+
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="slide2">
+
+<div class="card">
+
+<h1>📸 Foto Spesial 📸</h1>
+
+<img src="foto1.png">
+
+<div class="nav">
+<button onclick="nextSlide(2)">Lanjut ➡️</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" id="slide3">
+
+<div class="card">
+
+<h1>🎉 Selamat Ulang Tahun Ke-19 🎉</h1>
+
+<h2>Faiqoh Shofwatul Munadhillah ❤️</h2>
+
+<div class="ucapan">
+
+<p>
+Selamat ulang tahun yang ke-19.
+Semoga di usia yang baru ini selalu diberikan kesehatan,
+kebahagiaan, keberkahan, dan kesuksesan dalam setiap langkah.
+</p>
+
+<br>
+
+<p>
+Terima kasih telah menjadi pribadi yang kuat,
+baik hati, dan selalu memberikan energi positif
+kepada orang-orang di sekitarmu.
+</p>
+
+<br>
+
+<p>
+Semoga seluruh impian, harapan, dan cita-cita yang sedang
+diperjuangkan satu per satu menjadi kenyataan.
+</p>
+
+<br>
+
+<p>
+Hari ini adalah hari spesialmu.
+Nikmati setiap momennya dan jangan pernah berhenti tersenyum.
+❤️
+</p>
+
+</div>
+
+<div class="footer">
+Happy Birthday • 31 Mei • 19 Tahun 🎂
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function login(){
+
+let pass=document.getElementById("password").value;
+
+if(pass==="31-05-07"){
+
+document.getElementById("slide1").classList.remove("active");
+document.getElementById("slide2").classList.add("active");
+
+document.getElementById("musik").play();
+
+}else{
+
+alert("Password Salah!");
+
+}
+
+}
+
+function nextSlide(no){
+
+document.getElementById("slide"+no).classList.remove("active");
+document.getElementById("slide"+(no+1)).classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
+```
